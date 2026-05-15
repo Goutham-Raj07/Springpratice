@@ -20,8 +20,8 @@ public class Praticeon15may2027Application implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
 
-        service.addemp("arun",200000,"lead","aids","it");
-        service.addemp("Chelaom",15000,"manager","aids","it");
+//        service.addemp("arun",200000,"lead","aids","it");
+//        service.addemp("Chelaom",15000,"manager","aids","it");
         System.out.println(service.listall());
 
 
